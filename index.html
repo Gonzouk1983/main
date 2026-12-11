@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Gonzo Hub
+  </title>
+  <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+  <main>
+   <header>
+    <div class="brand">
+     <div class="logo">
+      G
+     </div>
+     <div>
+      <strong>
+       GONZO HUB
+      </strong>
+      <br/>
+      <small>
+       PERSONAL APPLICATION CENTRE
+      </small>
+     </div>
+    </div>
+    <div id="clock">
+    </div>
+   </header>
+   <h1>
+    Welcome back, Gonzo.
+   </h1>
+   <p>
+    Your applications. One destination.
+   </p>
+   <div class="bar">
+    <h2>
+     Applications
+    </h2>
+    <div>
+     <input aria-label="Search applications" id="search" placeholder="Search applications"/>
+     <button class="primary" id="add">
+      + Add application
+     </button>
+    </div>
+   </div>
+   <div class="grid" id="grid">
+   </div>
+   <footer>
+    GONZO OS · V1.0 — GitHub Pages application hub
+   </footer>
+  </main>
+  <dialog id="editor">
+   <form id="form">
+    <h2 id="heading">
+     Application settings
+    </h2>
+    <label>
+     Name
+     <input id="name" maxlength="80" required=""/>
+    </label>
+    <label>
+     Description
+     <input id="desc" maxlength="180"/>
+    </label>
+    <label>
+     URL (http or https)
+     <input id="url" placeholder="http://192.168.0.164:8080" type="url"/>
+    </label>
+    <label>
+     Icon
+     <input id="symbol" maxlength="12"/>
+    </label>
+    <div class="actions">
+     <button class="primary" type="submit">
+      Save
+     </button>
+     <button id="cancel" type="button">
+      Cancel
+     </button>
+    </div>
+   </form>
+  </dialog>
+  <script src="app.js" defer></script>
+ </body>
+</html>

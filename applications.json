@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Lighting Cockpit",
+        "description": "Hue & Govee control",
+        "url": "https://cockpit.gonzouk.uk/",
+        "icon": "💡"
+    },
+    {
+        "name": "Payment Diary",
+        "description": "Bills and payment calendar",
+        "url": "https://diary.gonzouk.uk/",
+        "icon": "💳"
+    },
+    {
+        "name": "Football Intelligence",
+        "description": "Predictions and analytics",
+        "url": "https://football.gonzouk.uk/",
+        "icon": "⚽"
+    },
+    {
+        "name": "Gonzo Drive",
+        "description": "Personal cloud storage",
+        "url": "",
+        "icon": "☁️"
+    },
+    {
+        "name": "Home Assistant",
+        "description": "Smart home automation",
+        "url": "",
+        "icon": "🏠"
+    },
+    {
+        "name": "Server Management",
+        "description": "System and Docker control",
+        "url": "",
+        "icon": "🖥️"
+    }
+]

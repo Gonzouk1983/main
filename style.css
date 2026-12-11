@@ -1,0 +1,179 @@
+* {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        background: radial-gradient(ellipse at top right,#241339,#0b0910 55%);
+        color: #f5f1ff;
+        font: 16px system-ui;
+        min-height: 100vh;
+    }
+
+    main {
+        max-width: 1150px;
+        margin: auto;
+        padding: 32px 24px;
+    }
+
+    header,.bar,.top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    header {
+        border-bottom: 1px solid #39294c;
+        padding-bottom: 24px;
+    }
+
+    .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .logo {
+        background: #7939d4;
+        border-radius: 14px;
+        padding: 12px 18px;
+        font-size: 28px;
+        font-weight: 900;
+    }
+
+    small,p {
+        color: #aaa0b8;
+    }
+
+    h1 {
+        font-size: clamp(30px,5vw,48px);
+        margin-bottom: 0;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    button,input {
+        font: inherit;
+        border: 1px solid #48335f;
+        border-radius: 10px;
+        padding: 11px;
+        color: inherit;
+        background: #20172d;
+    }
+
+    button {
+        cursor: pointer;
+    }
+
+    button:hover,a:hover {
+        background: #59328c;
+    }
+
+    input {
+        max-width: 100%;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+        gap: 18px;
+        margin-top: 20px;
+    }
+
+    .tile {
+        background: #181321;
+        border: 1px solid #38294b;
+        border-radius: 18px;
+        padding: 22px;
+        display: flex;
+        flex-direction: column;
+        min-height: 220px;
+    }
+
+    .symbol {
+        font-size: 28px;
+        background: #302044;
+        border-radius: 12px;
+        padding: 10px;
+    }
+
+    .tile h2 {
+        margin-bottom: 0;
+    }
+
+    .tile p {
+        flex: 1;
+    }
+
+    a.launch {
+        display: block;
+        text-align: center;
+        text-decoration: none;
+        background: #7135bf;
+        color: white;
+        border-radius: 9px;
+        padding: 12px;
+    }
+
+    .muted {
+        color: #b6a9c9;
+        font-size: 13px;
+    }
+
+    .actions {
+        display: flex;
+        gap: 8px;
+        margin-top: 12px;
+    }
+
+    .actions button {
+        font-size: 13px;
+        padding: 7px 12px;
+    }
+
+    footer {
+        border-top: 1px solid #38294b;
+        margin-top: 40px;
+        padding-top: 20px;
+        color: #aaa0b8;
+    }
+
+    dialog {
+        background: #191322;
+        color: white;
+        border: 1px solid #67468b;
+        border-radius: 16px;
+        width: min(440px,92vw);
+        padding: 24px;
+    }
+
+    dialog::backdrop {
+        background: #000b;
+    }
+
+    label {
+        display: block;
+        margin: 12px 0;
+    }
+
+    label input {
+        display: block;
+        width: 100%;
+        margin-top: 6px;
+    }
+
+    #clock {
+        text-align: right;
+    }
+
+    .bar {
+        margin-top: 32px;
+    }
+
+    .primary {
+        background: #7135bf;
+    }
